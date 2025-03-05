@@ -27,3 +27,6 @@ LiveRating.recalculate
 ```
 
 You should now find your player in the live rating list. They will be on the next monthly rating list too.
+
+## The Main Site
+Changes are also needed on the main site. Look at Player and User records of existing lifetime members on that site for details.
